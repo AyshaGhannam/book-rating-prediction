@@ -1,5 +1,6 @@
 # Phase 2: Deploying the Book Rating Model on Azure ML
 
+
 ## What I deployed
 
 | Item | Value |
@@ -8,8 +9,6 @@
 | Endpoint | `bookrating-endpoint` |
 | Deployment | `rf-deploy-v1` |
 | Instance | `Standard_DS2_v2`, 1 instance, Qatar Central |
-| Auth | Key |
-
 
 ## Files
 
@@ -94,5 +93,4 @@ Then get the new key with the `get-credentials` command above and run the tests 
 |---|---|---|---|---|
 | Nour Ben Ayed | Claude | Help understanding the Phase 2 steps from Lab 10 and Aicha's handoff. | Explained the order of the steps and helped me when I got stuck. | Did the steps myself in Azure ML with the Azure CLI: registered the model and deployed `rf-deploy-v1` on `bookrating-endpoint`. |
 | Nour Ben Ayed | Claude | Help with the input checks in the scoring script. | Suggested checks for missing fields, ratings from 1 to 5 and whole non-negative counts, and a way to set the error status code. | Used and edited the script, redeployed, and checked that a valid request returns 200 and bad requests return 424 with model status 400. |
-| Nour Ben Ayed | Claude | Help with the test scripts. | Suggested the test cases and helped fix an indentation error. | Ran the tests on the live endpoint: 20 of 20 rows within 1e-6 (largest difference 1.33e-15), 9 of 9 invalid cases passed, median 85 ms and p95 172 ms. 
-
+| Nour Ben Ayed | Claude | Help with the test scripts. | Suggested the test cases and helped fix an indentation error. | Ran the tests on the live endpoint: 20 of 20 rows within 1e-6 (largest difference 1.33e-15), 9 of 9 invalid cases passed, median 85 ms and p95 172 ms. |
