@@ -187,7 +187,7 @@ For features, `02_prepare_features` writes to a staging folder and publishes onl
 
 ### Runs
 
-Job `proj-bookrating-phase1` (ID `741628860534238`). Screenshots: [`evidence/job_runs/`](evidence/job_runs/).
+Job `proj-bookrating-phase1` (ID `741628860534238`)
 
 | Test | Run ID | Duration | Result |
 |---|---|---|---|
