@@ -473,7 +473,7 @@ In these rows the prediction stays close to the reader's average, with a smaller
 | Training run ID | `b80c285cc4ea42febd3ef8e5cc88e1a0` (run name `rf_v1_first_model`) |
 | Logged model ID | `m-acf95ca40bf34137878254f901870a15` |
 | MLflow experiment | `2825461051145532` |
-| Code commit | [TODO: commit SHA of the commit that contains `notebooks/06_train_random_forest.py`] |
+| Code commit | `be407b10a342113f4035f8efe4d423db68611d4a` (original training notebook upload) |
 | Data version | `features_frozen_v1` ([manifest](manifests/features_frozen_v1.json)) |
 | Parameters and seed | 100 trees, depth 12, min leaf 50, `max_features=1.0`, seed 42 |
 | Metrics | Test MAE 0.6609, RMSE 0.8481 (section 6) |
