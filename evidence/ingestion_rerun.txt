@@ -1,0 +1,8 @@
+Phase 1 - Ingestion Rerun Verification
+Notebook: 04_verify_ingestion_rerun
+Execution date: November 3, 2026
+Execution duration: 3 seconds
+
+SKIP: Goodreads v1 already exists. No upload performed.
+Raw file size: 4,318,621,741 bytes
+PASS: raw file path, size, and modification time are unchanged.
