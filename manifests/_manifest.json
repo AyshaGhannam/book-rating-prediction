@@ -1,0 +1,27 @@
+{
+  "name": "features_frozen_v1",
+  "created_utc": "2026-11-14T11:39:13.703994+00:00",
+  "source_path": "abfss://curated@bookrating60308393.dfs.core.windows.net/goodreads/v1/features/",
+  "source_tables": [
+    "dsai3202_databricks.proj_bookrating.features_train",
+    "dsai3202_databricks.proj_bookrating.features_validation",
+    "dsai3202_databricks.proj_bookrating.features_test"
+  ],
+  "splits": {
+    "train": {
+      "rows": 83638178,
+      "parquet_files": 21,
+      "bytes": 1154250813
+    },
+    "validation": {
+      "rows": 10457550,
+      "parquet_files": 9,
+      "bytes": 145143332
+    },
+    "test": {
+      "rows": 10455821,
+      "parquet_files": 9,
+      "bytes": 145107570
+    }
+  }
+}
