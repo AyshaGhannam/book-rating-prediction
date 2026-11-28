@@ -605,7 +605,7 @@ Then get the new key with the `get-credentials` command above and run the tests 
 |---|---|
 | Valid input | HTTP 200; row `r01` predicted 3.704857192378488, with model version `bookrating-rf-v1_1` |
 | Invalid input | 9 invalid cases tested (including missing fields, out-of-range ratings and invalid counts). All passed: HTTP 424, model status 400, clear error message |
-| Offline vs deployed consistency | The 20 rows of [`handoff/fixed_inputs_v1.csv`](handoff/fixed_inputs_v1.csv), matched by `row_id`, absolute tolerance 1e-6: **PASS**, 20 of 20 rows within tolerance, largest difference 1.33e-15 |
+| Offline vs deployed consistency | The 20 rows of [`handoff/fixed_inputs_v1.csv`](handoff/fixed_inputs_v1.csv), matched by `row_id`, absolute tolerance 1e-6: **PASS**, 20 of 20 rows within tolerance, largest difference in the latest test 8.8817841970e-16 |
 | Performance | 50 calls, 0 errors: median 85 ms, 95th percentile 172 ms, maximum 178 ms |
 
 The consistency check compares the deployed predictions with the saved model's predictions on the same fixed inputs and the same model version. The latency was measured from a laptop, so it includes network time. Latency target: [NOUR: state the target that was set before the test, and whether the measured latency met it.]
